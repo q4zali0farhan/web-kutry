@@ -2,21 +2,92 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
+    <!-- 1. ATURAN VIEWPORT AGAR RESPONSIF -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rekomendasi Gadget Terbaik</title>
+    <title>Rekomendasi Produk Affiliate</title>
     <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f4f9; color: #333; text-align: center; padding: 50px; }
-        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        h1 { color: #007bff; }
-        .link-button { display: inline-block; padding: 10px 20px; color: white; background-color: #28a745; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 15px; }
+        /* Base Style (Umum) */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Container utama menggunakan max-width agar tidak melar di laptop */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 { text-align: center; color: #333; }
+
+        /* 2. LAYOUT KARTU PRODUK (Menggunakan Flexbox) */
+        .grid-produk {
+            display: flex;
+            flex-wrap: wrap; /* Supaya kalau gak muat, otomatis turun ke bawah */
+            gap: 20px; /* Jarak antar kartu */
+            justify-content: center;
+        }
+
+        .kartu {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            /* Di layar lebar, 1 baris muat 2 kartu (dikurangi gap) */
+            flex: 1 1 calc(50% - 20px); 
+            box-sizing: border-box;
+            transition: transform 0.2s;
+        }
+
+        .kartu:hover { transform: translateY(-5px); }
+        .kartu img { width: 100%; border-radius: 8px; }
+        .btn-beli {
+            display: block;
+            text-align: center;
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* 3. MEDIA QUERY (KHUSUS UNTUK LAYAR HP < 600px) */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            h1 { font-size: 24px; }
+            
+            /* Di HP, paksa 1 baris hanya memuat 1 kartu saja penuh */
+            .kartu {
+                flex: 1 1 100%; 
+            }
+        }
     </style>
 </head>
 <body>
+
     <div class="container">
-        <h1>Selamat Datang di Web Rekomendasiku!</h1>
-        <p>Di sini aku bakal share produk-produk keren yang udah aku review.</p>
-        <!-- Di sini nanti kamu bisa edit style dan pasang link affiliatemu -->
-        <a href="#" class="link-button">Lihat Rekomendasi Earphone</a>
+        <h1>Rekomendasi Gadget & Hobi</h1>
+        
+        <div class="grid-produk">
+            <!-- Kartu Produk 1 -->
+            <div class="kartu">
+                <h3>Earphone Bluetooth Mantap</h3>
+                <p>Suara bass jedag-jedug, baterai awet seharian cocok buat santai.</p>
+                <a href="#" class="btn-beli">Cek Harga Toko</a>
+            </div>
+
+            <!-- Kartu Produk 2 -->
+            <div class="kartu">
+                <h3>Kacamata Anti Radiasi</h3>
+                <p>Lensa khusus ngelindungin mata kamu pas lagi natap layar laptop lama.</p>
+                <a href="#" class="btn-beli">Cek Harga Toko</a>
+            </div>
+        </div>
     </div>
+
 </body>
 </html>
