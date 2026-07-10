@@ -2,92 +2,104 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <!-- 1. ATURAN VIEWPORT AGAR RESPONSIF -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rekomendasi Produk Affiliate</title>
-    <style>
-        /* Base Style (Umum) */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
-            margin: 0;
-            padding: 20px;
-        }
-
-        /* Container utama menggunakan max-width agar tidak melar di laptop */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        h1 { text-align: center; color: #333; }
-
-        /* 2. LAYOUT KARTU PRODUK (Menggunakan Flexbox) */
-        .grid-produk {
-            display: flex;
-            flex-wrap: wrap; /* Supaya kalau gak muat, otomatis turun ke bawah */
-            gap: 20px; /* Jarak antar kartu */
-            justify-content: center;
-        }
-
-        .kartu {
-            background: white;
-            padding: 15px;
-            border-radius: 12px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            /* Di layar lebar, 1 baris muat 2 kartu (dikurangi gap) */
-            flex: 1 1 calc(50% - 20px); 
-            box-sizing: border-box;
-            transition: transform 0.2s;
-        }
-
-        .kartu:hover { transform: translateY(-5px); }
-        .kartu img { width: 100%; border-radius: 8px; }
-        .btn-beli {
-            display: block;
-            text-align: center;
-            background-color: #007bff;
-            color: white;
-            padding: 10px;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: bold;
-            margin-top: 10px;
-        }
-
-        /* 3. MEDIA QUERY (KHUSUS UNTUK LAYAR HP < 600px) */
-        @media (max-width: 600px) {
-            body { padding: 10px; }
-            h1 { font-size: 24px; }
-            
-            /* Di HP, paksa 1 baris hanya memuat 1 kartu saja penuh */
-            .kartu {
-                flex: 1 1 100%; 
-            }
-        }
-    </style>
+    <title>TechCatalog - Pusat Aksesoris Gadget</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css"> 
 </head>
 <body>
 
-    <div class="container">
-        <h1>Rekomendasi Gadget & Hobi</h1>
-        
-        <div class="grid-produk">
-            <!-- Kartu Produk 1 -->
-            <div class="kartu">
-                <h3>Earphone Bluetooth Mantap</h3>
-                <p>Suara bass jedag-jedug, baterai awet seharian cocok buat santai.</p>
-                <a href="#" class="btn-beli">Cek Harga Toko</a>
+    <!-- Navigasi -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-laptop-code mr-2"></i> TechCatalog</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+                </ul>
             </div>
+        </div>
+    </nav>
 
-            <!-- Kartu Produk 2 -->
-            <div class="kartu">
-                <h3>Kacamata Anti Radiasi</h3>
-                <p>Lensa khusus ngelindungin mata kamu pas lagi natap layar laptop lama.</p>
-                <a href="#" class="btn-beli">Cek Harga Toko</a>
+    <!-- Hero -->
+    <div class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 font-weight-bold">TechCatalog Hub</h1>
+            <p class="lead">Temukan ribuan aksesoris gadget terbaik untuk menunjang produktivitas Anda.</p>
+        </div>
+    </div>
+
+    <!-- Kategori Section -->
+    <div class="container mt-5">
+        <h3 class="mb-4 text-center font-weight-bold">Jelajahi Kategori</h3>
+        <div class="row">
+            <!-- Kategori 1-8 -->
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-headphones"></i></div>
+                    <h6>Audio & Sound</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-mouse"></i></div>
+                    <h6>Mouse & Keyboard</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-desktop"></i></div>
+                    <h6>Monitor</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-charging-station"></i></div>
+                    <h6>Charger & Power</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-hdd"></i></div>
+                    <h6>Storage</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-wifi"></i></div>
+                    <h6>Networking</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-camera"></i></div>
+                    <h6>Webcam</h6>
+                </a>
+            </div>
+            <div class="col-lg-3 col-md-4 col-6 mb-4">
+                <a href="category.html" class="cat-card">
+                    <div class="cat-icon"><i class="fas fa-gamepad"></i></div>
+                    <h6>Gaming Gear</h6>
+                </a>
             </div>
         </div>
     </div>
 
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 TechCatalog. Dibuat dengan performa tinggi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

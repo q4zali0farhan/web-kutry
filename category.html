@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio & Sound - TechCatalog</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-laptop-code mr-2"></i> TechCatalog</a>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="font-weight-bold">Audio & Sound</h2>
+            <span class="text-muted">12 Produk</span>
+        </div>
+
+        <div class="row">
+            <script>
+                for(let i=1; i<=12; i++) {
+                    document.write(`
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                        <div class="product-card">
+                            <div class="product-img-wrapper">
+                                <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400" alt="Produk" class="product-img">
+                            </div>
+                            <div class="product-info">
+                                <h6 class="product-title">Earphone TWS ${i}</h6>
+                                <div class="product-price">Rp 150.000</div>
+                                <a href="#" class="btn-detail mt-3">Lihat Detail</a>
+                            </div>
+                        </div>
+                    </div>`);
+                }
+            </script>
+        </div>
+
+        <nav class="mt-4">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled"><a class="page-link" href="#">Sebelumnya</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">Selanjutnya</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <footer class="text-center">
+        <div class="container"><p>&copy; 2026 TechCatalog.</p></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
